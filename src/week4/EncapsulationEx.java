@@ -12,9 +12,7 @@ class Student {
         this.sid = sid;
     }
 
-    public String getName() {
-        return name;
-    }
+
 
     public void setName(String name) {
         this.name = name;
@@ -22,8 +20,9 @@ class Student {
 
     public class EncapsulationEx {
         public static void main(String[] args) {
+
             Student obj = new Student();
-            obj.sid = -127;
+            obj.sid = 127;
             obj.name = "teja";
             System.out.println(obj.sid);
             System.out.println(obj.name);
